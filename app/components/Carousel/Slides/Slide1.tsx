@@ -8,7 +8,7 @@ export function Slide1() {
         <h1 className="text-5xl font-bold">Para sua empresa</h1>
         <div className="flex flex-col">
           <p>Nós temos a solução ideal para você sua empresa.</p>
-          <p className="max-w-lg">Faça um orçamento no melhor Self Storage de Salvador agora de forma simples, prática e descomplicada.</p>
+          <p className="max-w-lg">Faça um orçamento no melhor Self Storage de Aracaju agora de forma simples, prática e descomplicada.</p>
         </div>
         <div>
           <Button
