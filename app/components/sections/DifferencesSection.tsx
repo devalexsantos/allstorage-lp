@@ -37,7 +37,6 @@ export function DifferencesSection() {
       <div className="m-auto w-full max-w-6xl flex flex-col justify-center items-center gap-4 py-16 px-6">
         <Title>Diferenciais</Title>
         <SubTitle>Somos o melhor Self Storage em Aracaju!</SubTitle>
-
         <div className="flex flex-col md:flex-row flex-wrap justify-center gap-6">
           {differences.map((difference, index) => (
             <div key={index} className="flex items-center gap-4 bg-white p-4 rounded-lg shadow-md w-full md:w-1/3">
