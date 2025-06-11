@@ -16,7 +16,7 @@ export function BenefitsSection() {
             <Image src="/beneficios-para-voce.jpg" alt="Benefícios para você" width={300} height={300} className="rounded-lg shadow-lg" />
             <SubTitle>Excelente para Você</SubTitle>
             <p className="text-base">
-              Para quem está de mudança, vai viajar a trabalho ou para um intercâmbio, tem uma coleção que já não cabe mais em casa ou se o apartamento ficou pequeno? A All Storage é a melhor opção de Self Storage em Salvador.
+              Para quem está de mudança, vai viajar a trabalho ou para um intercâmbio, tem uma coleção que já não cabe mais em casa ou se o apartamento ficou pequeno? A All Storage é a melhor opção de Self Storage em Aracaju.
             </p>
           </div>
 

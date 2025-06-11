@@ -10,12 +10,12 @@ export function WhatIsItForSection() {
     {
       title: "Estoques",
       icon: <Warehouse className="w-6 h-6 text-primary-900" />,
-      description: "Um espaço na All Storage é muito inferior a um aluguel de galpões ou salas comerciais, aqui não existe cobrança de condomínio, IPTU e energia. Você tem total de liberdade para acessar seu box, onde só você tema acesso a ele de forma segura. Está precisando de espaço para seu estoque, vem para All, o melhor Self Storage em Salvador."
+      description: "Um espaço na All Storage é muito inferior a um aluguel de galpões ou salas comerciais, aqui não existe cobrança de condomínio, IPTU e energia. Você tem total de liberdade para acessar seu box, onde só você tema acesso a ele de forma segura. Está precisando de espaço para seu estoque, vem para All, o melhor Self Storage em Aracaju."
     },
     {
       title: "E-Commerce",
       icon: <ShoppingCart className="w-6 h-6 text-primary-900" />,
-      description: "Não esquecemos também de vocês que trabalham com e-comerce , com um Uma excelente localização que pode ajudar na redução da logística, tendo um local de apoio com salas de reuniões e pontos de trabalho com acesso a internet. A All Storage é o seu Self Storage em Salvador."
+      description: "Não esquecemos também de vocês que trabalham com e-comerce , com um Uma excelente localização que pode ajudar na redução da logística, tendo um local de apoio com salas de reuniões e pontos de trabalho com acesso a internet. A All Storage é o seu Self Storage em Aracaju."
     },
     {
       title: "Estoques Sazonais",
@@ -25,7 +25,7 @@ export function WhatIsItForSection() {
     {
       title: "Organização",
       icon: <Layers className="w-6 h-6 text-primary-900" />,
-      description: "A All Storage pode se transformar na extensão da sua casa ou escritório e, de uma vez por todas, acabar com o seu problema de falta de espaço e ajudá-lo na organização das suas coisas. Com instalações modernas, limpas, confortáveis e seguras, somos Self Storage em Salvador para você e sua empresa."
+      description: "A All Storage pode se transformar na extensão da sua casa ou escritório e, de uma vez por todas, acabar com o seu problema de falta de espaço e ajudá-lo na organização das suas coisas. Com instalações modernas, limpas, confortáveis e seguras, somos Self Storage em Aracaju para você e sua empresa."
     },
     {
       title: "Reforma e Mudanças",
